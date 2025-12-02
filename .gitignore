@@ -1,0 +1,37 @@
+# Obsidian specific
+.obsidian/workspace.json
+.obsidian/app.json
+.obsidian/core-plugins.json
+.obsidian/plugins/
+.obsidian/themes/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Build files (if any)
+build/
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
